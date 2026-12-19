@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عربی صرف و گردانیں - تعلیمی پورٹل</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Font: Modern English Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        @font-face {
+            font-family: 'Urdu';
+            src: url('Urdu.woff') format('woff');
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'Arabic';
+            src: url('Arabic.woff') format('woff');
+            font-display: swap;
+        }
+        body {
+            font-family: 'Urdu', serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 50%, #fdf4ff 100%);
+            min-height: 100vh;
+            line-height: 2.2;
+        }
+        .font-arabic {
+            font-family: 'Arabic', serif;
+            line-height: 1.8;
+        }
+        .font-english {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            direction: ltr;
+            line-height: 1.5;
+        }
+        .speakable {
+            padding: 0;
+            border: 0;
+            background: transparent;
+            cursor: pointer;
+        }
+        .speakable:focus-visible {
+            outline: 2px solid #0284c7;
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        .lesson-content {
+            line-height: 2.1;
+            overflow-wrap: anywhere;
+        }
+        .lesson-content h1,
+        .lesson-content h2,
+        .lesson-content h3 {
+            color: #312e81;
+            font-weight: 700;
+            line-height: 1.8;
+            margin: 1.75rem 0 0.75rem;
+        }
+        .lesson-content h1 { font-size: 1.8rem; }
+        .lesson-content h2 { font-size: 1.5rem; }
+        .lesson-content h3 { font-size: 1.2rem; }
+        .lesson-content p,
+        .lesson-content ul,
+        .lesson-content ol,
+        .lesson-content blockquote,
+        .lesson-content pre {
+            margin: 0.9rem 0;
+        }
+        .lesson-content ul,
+        .lesson-content ol {
+            padding-right: 1.75rem;
+        }
+        .lesson-content li { padding-right: 0.25rem; margin: 0.25rem 0; }
+        .lesson-content blockquote {
+            border-right: 4px solid #818cf8;
+            border-radius: 0.5rem 0 0 0.5rem;
+            background: #eef2ff;
+            padding: 0.75rem 1rem;
+            color: #3730a3;
+        }
+        .lesson-content code {
+            border-radius: 0.35rem;
+            background: #f1f5f9;
+            padding: 0.1rem 0.35rem;
+            direction: ltr;
+            unicode-bidi: isolate;
+            font-family: 'Plus Jakarta Sans', monospace;
+            font-size: 0.9em;
+        }
+        .lesson-content pre {
+            overflow-x: auto;
+            border-radius: 0.85rem;
+            background: #0f172a;
+            padding: 1rem 1.25rem;
+            color: #e2e8f0;
+            direction: ltr;
+            text-align: left;
+        }
+        .lesson-content pre code { background: transparent; padding: 0; color: inherit; }
+        .lesson-content hr { margin: 1.75rem 0; border-color: #e2e8f0; }
+        .lesson-table-wrap { margin: 1.25rem 0; overflow-x: auto; border-radius: 0.85rem; border: 1px solid #e2e8f0; }
+        .lesson-content table { width: 100%; min-width: 620px; border-collapse: collapse; }
+        .lesson-content th { background: #eef2ff; color: #312e81; font-weight: 700; }
+        .lesson-content th,
+        .lesson-content td { border-bottom: 1px solid #e2e8f0; padding: 0.65rem 0.85rem; text-align: right; }
+        .lesson-content tr:last-child td { border-bottom: 0; }
+        .lesson-nav-button[aria-current="page"] {
+            background: white;
+            color: #4338ca;
+            box-shadow: 0 4px 12px rgb(15 23 42 / 12%);
+        }
+        /* Custom Select Dropdown Styling */
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234f46e5' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: left 1rem center;
+            background-size: 1.25em;
+        }
+        /* Smooth Card Animations */
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased pb-16">
+
+    <header class="bg-gradient-to-l from-indigo-700 via-purple-700 to-fuchsia-600 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 py-7 sm:px-6 lg:px-8">
+            <div class="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+                <div>
+                    <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-english font-semibold tracking-wide">By: Ali Ahmad Attari</span>
+                    <h1 class="mt-2 text-2xl font-bold tracking-wide sm:text-3xl">📖 عربی صرف و گردانیں</h1>
+                    <p class="mt-1 text-sm text-indigo-100">آسان اسباق کے ساتھ گردان کا انگلش ترجمہ کرنا سیکھیں</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="rounded-2xl border border-white/20 bg-white/10 px-4 py-2 text-center">
+                        <p class="text-xs text-indigo-100">دستیاب اسباق</p>
+                        <p class="font-english text-xl font-bold">08</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/20 bg-white/10 px-4 py-2 text-center">
+                        <p class="text-xs text-indigo-100">کل افعال</p>
+                        <p id="totalVerbsCount" class="font-english text-xl font-bold">--</p>
+                    </div>
+                </div>
+            </div>
+            <nav aria-label="مرکزی نیویگیشن" class="mt-6 -mx-1 flex gap-2 overflow-x-auto px-1 pb-2">
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="home">🏠 ہوم</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-1">سبق 01</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-2">سبق 02</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-3">سبق 03</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-4">سبق 04</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-5">سبق 05</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-6">سبق 06</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-7">سبق 07</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="lesson-8">سبق 08</button>
+                <button type="button" class="lesson-nav-button shrink-0 rounded-xl bg-white/10 px-4 py-2 text-sm font-bold transition hover:bg-white/20" data-page="gardans">گردانیں</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+        <section id="homePage" class="fade-in">
+            <div class="relative mb-8 overflow-hidden rounded-3xl bg-gradient-to-l from-indigo-700 via-purple-700 to-pink-600 px-6 py-10 text-white shadow-xl sm:px-10 sm:py-14">
+                <div class="pointer-events-none absolute -left-12 -top-20 h-64 w-64 rounded-full bg-white/10"></div>
+                <div class="pointer-events-none absolute -bottom-28 right-1/3 h-72 w-72 rounded-full bg-fuchsia-300/10"></div>
+                <div class="relative max-w-3xl">
+                    <span class="font-english text-sm font-semibold tracking-widest text-indigo-100">YOUR GARDAN LEARNING JOURNEY</span>
+                    <h2 class="mt-3 text-3xl font-bold leading-relaxed sm:text-5xl">گردان کا انگلش ترجمہ کرنا  سیکھیں،<br>آسان اور خوبصورت انداز میں</h2>
+                    <p class="mt-4 max-w-2xl text-base leading-8 text-white/85 sm:text-lg">آٹھ مرحلہ وار اسباق میں عربی افعال اور ان کی گردانوں کو سمجھیں، مثالوں کے ساتھ مشق کریں، ۔</p>
+                    <button type="button" class="mt-7 rounded-xl bg-white px-6 py-3 font-bold text-indigo-700 shadow-lg transition hover:-translate-y-0.5 hover:bg-indigo-50" data-page="lesson-1">پہلا سبق شروع کریں <span aria-hidden="true">←</span></button>
+                </div>
+            </div>
+
+            <div class="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                <article class="rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm">
+                    <p class="text-sm text-slate-500">دستیاب افعال</p>
+                    <p id="dashboardVerbCount" class="mt-2 font-english text-3xl font-bold text-indigo-700">--</p>
+                    <p class="mt-1 text-sm text-slate-500">عربی افعال اور معانی</p>
+                </article>
+                <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm">
+                    <p class="text-sm text-slate-500">کل گردانیں</p>
+                    <p id="dashboardGardanCount" class="mt-2 font-english text-3xl font-bold text-emerald-700">--</p>
+                    <p class="mt-1 text-sm text-slate-500">مختلف صرفی ابواب</p>
+                </article>
+                <article class="rounded-2xl border border-fuchsia-100 bg-white p-5 shadow-sm">
+                    <p class="text-sm text-slate-500">سیکھنے کے اسباق</p>
+                    <p class="mt-2 font-english text-3xl font-bold text-fuchsia-700">08</p>
+                    <p class="mt-1 text-sm text-slate-500">مرحلہ وار رہنمائی</p>
+                </article>
+                <article class="rounded-2xl border border-amber-100 bg-white p-5 shadow-sm">
+                    <p class="text-sm text-slate-500">مشق کے صیغے</p>
+                    <p id="dashboardFormCount" class="mt-2 font-english text-3xl font-bold text-amber-700">--</p>
+                    <p class="mt-1 text-sm text-slate-500">تمام افعال کی گردانوں میں</p>
+                </article>
+            </div>
+
+            <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                    <p class="font-english text-xs font-bold tracking-widest text-indigo-600">LEARNING PATH</p>
+                    <h2 class="mt-1 text-2xl font-bold text-slate-900">آپ کے اسباق</h2>
+                </div>
+                <button type="button" class="rounded-lg px-4 py-2 text-sm font-bold text-indigo-700 transition hover:bg-indigo-50" data-page="gardans">تمام گردانیں دیکھیں ←</button>
+            </div>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-1"><span class="font-english text-sm font-bold text-indigo-600">LESSON 01</span><span class="mt-2 block text-lg font-bold text-slate-900">فعل ماضی معروف</span><span class="mt-1 block text-sm text-slate-500">فاعل اور بنیادی ماضی کے صیغے</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-2"><span class="font-english text-sm font-bold text-indigo-600">LESSON 02</span><span class="mt-2 block text-lg font-bold text-slate-900">ماضی مجہول</span><span class="mt-1 block text-sm text-slate-500">مجہول اور منفی ماضی کی پہچان</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-3"><span class="font-english text-sm font-bold text-indigo-600">LESSON 03</span><span class="mt-2 block text-lg font-bold text-slate-900">ماضی کی مزید اقسام</span><span class="mt-1 block text-sm text-slate-500">قریب، احتمالی اور دیگر صیغے</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-4"><span class="font-english text-sm font-bold text-indigo-600">LESSON 04</span><span class="mt-2 block text-lg font-bold text-slate-900">فعل مضارع</span><span class="mt-1 block text-sm text-slate-500">حال اور مستقبل کے معروف صیغے</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-5"><span class="font-english text-sm font-bold text-indigo-600">LESSON 05</span><span class="mt-2 block text-lg font-bold text-slate-900">مضارع کی نفی</span><span class="mt-1 block text-sm text-slate-500">نفی، تاکید اور جزم کے اصول</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-6"><span class="font-english text-sm font-bold text-indigo-600">LESSON 06</span><span class="mt-2 block text-lg font-bold text-slate-900">نونِ تاکید</span><span class="mt-1 block text-sm text-slate-500">ثقیلہ اور خفیفہ کے قواعد</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-7"><span class="font-english text-sm font-bold text-indigo-600">LESSON 07</span><span class="mt-2 block text-lg font-bold text-slate-900">فعل امر</span><span class="mt-1 block text-sm text-slate-500">امر حاضر اور مؤکد کے صیغے</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+                <button type="button" class="group rounded-2xl border border-slate-200 bg-white p-5 text-right shadow-sm transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg" data-page="lesson-8"><span class="font-english text-sm font-bold text-indigo-600">LESSON 08</span><span class="mt-2 block text-lg font-bold text-slate-900">فعل نہی</span><span class="mt-1 block text-sm text-slate-500">منع اور نہی کے صیغے</span><span class="mt-4 block text-sm font-bold text-indigo-700">سبق پڑھیں ←</span></button>
+            </div>
+        </section>
+
+        <section id="lessonPage" class="hidden">
+            <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+                <button type="button" class="rounded-xl border border-slate-200 bg-white px-4 py-2 font-bold text-slate-700 shadow-sm transition hover:bg-slate-50" data-page="home">← ہوم پر واپس</button>
+                <div class="flex gap-2">
+                    <button id="previousLesson" type="button" class="rounded-xl border border-indigo-200 bg-white px-4 py-2 font-bold text-indigo-700 transition hover:bg-indigo-50">← پچھلا سبق</button>
+                    <button id="nextLesson" type="button" class="rounded-xl bg-indigo-600 px-4 py-2 font-bold text-white transition hover:bg-indigo-700">اگلا سبق →</button>
+                </div>
+            </div>
+            <article id="lessonContent" class="lesson-content rounded-3xl border border-indigo-100 bg-white p-5 shadow-sm sm:p-8 lg:p-10"></article>
+            <div id="lessonError" class="hidden rounded-2xl border border-rose-200 bg-rose-50 p-5 text-rose-800"></div>
+            <div class="mt-5 flex justify-between gap-3">
+                <button type="button" class="rounded-xl px-4 py-2 font-bold text-indigo-700 transition hover:bg-indigo-50" data-page="home">ہوم پر واپس</button>
+                <button id="nextLessonBottom" type="button" class="rounded-xl bg-indigo-600 px-5 py-2 font-bold text-white transition hover:bg-indigo-700">اگلا سبق →</button>
+            </div>
+        </section>
+
+        <section id="gardanPage" class="hidden">
+
+        <!-- 1. Dropdown Selection Section -->
+        <section class="bg-white/95 backdrop-blur-md rounded-3xl shadow-xl border border-indigo-100 p-6 sm:p-8 mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Column 1: Verb Selection -->
+                <div class="bg-gradient-to-br from-indigo-50/80 to-blue-50/80 p-5 rounded-2xl border border-indigo-100">
+                    <label for="verbSelect" class="block text-sm font-bold text-indigo-900 mb-3 flex items-center gap-2">
+                        <span class="w-7 h-7 rounded-full bg-indigo-600 text-white font-english text-xs flex items-center justify-center shadow-sm">1</span>
+                        پہلے فعل (صیغہ / باب) منتخب کریں:
+                    </label>
+                    <select id="verbSelect" class="w-full bg-white border-2 border-indigo-200 text-slate-800 rounded-xl px-4 py-3 pl-10 text-base font-semibold shadow-sm focus:outline-none focus:border-indigo-600 focus:ring-4 focus:ring-indigo-500/10 transition cursor-pointer">
+                        <option value="">ڈیٹا لوڈ ہو رہا ہے...</option>
+                    </select>
+                </div>
+
+                <!-- Column 2: Gardan Selection -->
+                <div class="bg-gradient-to-br from-purple-50/80 to-pink-50/80 p-5 rounded-2xl border border-purple-100">
+                    <label for="gardanSelect" class="block text-sm font-bold text-purple-900 mb-3 flex items-center gap-2">
+                        <span class="w-7 h-7 rounded-full bg-purple-600 text-white font-english text-xs flex items-center justify-center shadow-sm">2</span>
+                        اب اس فعل کی گردان منتخب کریں:
+                    </label>
+                    <select id="gardanSelect" class="w-full bg-white border-2 border-purple-200 text-slate-800 rounded-xl px-4 py-3 pl-10 text-base font-semibold shadow-sm focus:outline-none focus:border-purple-600 focus:ring-4 focus:ring-purple-500/10 transition cursor-pointer">
+                        <option value="">پہلے فعل منتخب کریں...</option>
+                    </select>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Error Message Box (Hidden by default) -->
+        <div id="errorBox" class="hidden bg-rose-50 border-r-4 border-rose-500 text-rose-800 p-5 rounded-2xl shadow-md mb-8">
+            <p class="font-bold">⚠️ فائل لوڈ کرنے میں مسئلہ پیش آیا!</p>
+            <p id="errorText" class="text-sm mt-1">براہ کرم یقینی بنائیں کہ <code>all_gardans.json</code> اسی فولڈر میں موجود ہے اور آپ Live Server استعمال کر رہے ہیں۔</p>
+        </div>
+
+        <!-- 2. Selected Verb & Meaning Showcase Section -->
+        <section id="verbDetailsCard" class="hidden fade-in bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden mb-8">
+            <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 h-2 w-full"></div>
+            <div class="p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                
+                <!-- Arabic Verb -->
+                <div class="text-center md:text-right flex-1">
+                    <span id="verbBadge" class="inline-block bg-amber-100 text-amber-800 text-xs font-english font-bold px-3 py-1 rounded-full mb-2">
+                        VERB #1
+                    </span>
+                    <h2 id="displayArabic" class="font-arabic text-4xl sm:text-5xl font-bold text-slate-900 tracking-wide py-1">
+                        نَصَرَ / يَنْصُرُ
+                    </h2>
+                </div>
+
+                <!-- Divider -->
+                <div class="hidden md:block w-px h-20 bg-slate-200"></div>
+
+                <!-- Urdu & English Meanings -->
+                <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+                    <!-- Urdu Box -->
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-2xl px-6 py-4 text-center flex-1 sm:min-w-[180px]">
+                        <span class="text-xs font-bold text-emerald-700 block mb-1">اردو ترجمہ</span>
+                        <p id="displayUrdu" class="text-xl font-bold text-emerald-950">مدد کرنا</p>
+                    </div>
+                    
+                    <!-- English Box -->
+                    <div class="bg-sky-50 border border-sky-200 rounded-2xl px-6 py-4 text-center flex-1 sm:min-w-[180px]">
+                        <span class="text-xs font-bold text-sky-700 block mb-1">انگریزی ترجمہ</span>
+                        <button id="displayEnglish" type="button" class="speakable font-english text-xl font-bold text-sky-950">To Help</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Gardan Table Section -->
+        <section id="gardanTableCard" class="hidden fade-in bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+            
+            <!-- Table Header Banner -->
+            <div class="bg-gradient-to-l from-teal-600 to-emerald-600 px-6 py-5 text-white flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <span id="displayGardanNo" class="w-9 h-9 rounded-xl bg-white/20 backdrop-blur-sm font-english font-bold flex items-center justify-center text-lg shadow-inner">
+                        1
+                    </span>
+                    <h3 id="displayGardanName" class="text-xl sm:text-2xl font-bold">
+                        فعل ماضی مثبت معروف
+                    </h3>
+                </div>
+                <span id="displaySighayCount" class="bg-white/20 text-white text-xs px-4 py-1.5 rounded-full font-semibold">
+                    کل 14 صیغے
+                </span>
+            </div>
+
+            <!-- Responsive Table -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-right border-collapse">
+                    <thead>
+                        <tr class="bg-slate-50 border-b-2 border-slate-200 text-slate-600 text-sm">
+                            <th class="py-4 px-5 font-bold w-16 text-center">#</th>
+                            <th class="py-4 px-6 font-bold">صیغہ (Gardan Form)</th>
+                            <th class="py-4 px-6 font-bold text-left font-english">English Translation</th>
+                        </tr>
+                    </thead>
+                    <tbody id="gardanTableBody" class="divide-y divide-slate-100 text-base">
+                        <!-- Dynamic Rows Will Appear Here -->
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+        </section>
+    </main>
+
+    <!-- JavaScript Logic -->
+    <script>
+        let allVerbsData = [];
+
+        const verbSelect = document.getElementById('verbSelect');
+        const gardanSelect = document.getElementById('gardanSelect');
+        const totalVerbsCount = document.getElementById('totalVerbsCount');
+        const errorBox = document.getElementById('errorBox');
+        const verbDetailsCard = document.getElementById('verbDetailsCard');
+        const gardanTableCard = document.getElementById('gardanTableCard');
+        const homePage = document.getElementById('homePage');
+        const lessonPage = document.getElementById('lessonPage');
+        const gardanPage = document.getElementById('gardanPage');
+        const lessonContent = document.getElementById('lessonContent');
+        const lessonError = document.getElementById('lessonError');
+        const lessonCache = new Map();
+        let currentLesson = 0;
+
+        function escapeHTML(text) {
+            return text.replace(/[&<>"']/g, character => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#39;'
+            })[character]);
+        }
+
+        function renderInlineMarkdown(text) {
+            let html = escapeHTML(text);
+            const codeSpans = [];
+            html = html.replace(/`([^`]+)`/g, (_, code) => {
+                codeSpans.push(`<code>${code}</code>`);
+                return `@@CODE${codeSpans.length - 1}@@`;
+            });
+            html = html
+                .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+                .replace(/__(.+?)__/g, '<strong>$1</strong>')
+                .replace(/\*(.+?)\*/g, '<em>$1</em>')
+                .replace(/_(.+?)_/g, '<em>$1</em>');
+            return html.replace(/@@CODE(\d+)@@/g, (_, index) => codeSpans[Number(index)]);
+        }
+
+        function renderMarkdown(markdown) {
+            const lines = markdown.replace(/\r\n/g, '\n').split('\n');
+            const output = [];
+            let index = 0;
+
+            const isTableSeparator = line => line.split('|')
+                .filter(cell => cell.trim())
+                .every(cell => /^:?-{3,}:?$/.test(cell.trim()));
+            const isBlockStart = line => /^(#{1,6}\s|```|>\s?|[-*_]{3,}\s*$|\s*[-*+]\s+|\s*\d+\.\s+)/.test(line) ||
+                (line.includes('|') && index + 1 < lines.length && isTableSeparator(lines[index + 1]));
+            const tableCells = line => line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(cell => cell.trim());
+
+            while (index < lines.length) {
+                const line = lines[index];
+                if (!line.trim()) {
+                    index++;
+                    continue;
+                }
+
+                if (line.startsWith('```')) {
+                    const codeLines = [];
+                    index++;
+                    while (index < lines.length && !lines[index].startsWith('```')) {
+                        codeLines.push(lines[index]);
+                        index++;
+                    }
+                    if (index < lines.length) index++;
+                    output.push(`<pre><code>${escapeHTML(codeLines.join('\n'))}</code></pre>`);
+                    continue;
+                }
+
+                const heading = line.match(/^(#{1,6})\s+(.+)$/);
+                if (heading) {
+                    const level = Math.min(heading[1].length, 3);
+                    output.push(`<h${level}>${renderInlineMarkdown(heading[2])}</h${level}>`);
+                    index++;
+                    continue;
+                }
+
+                if (/^(\s*[-*_]){3,}\s*$/.test(line)) {
+                    output.push('<hr>');
+                    index++;
+                    continue;
+                }
+
+                if (line.includes('|') && index + 1 < lines.length && isTableSeparator(lines[index + 1])) {
+                    const headers = tableCells(line);
+                    index += 2;
+                    const rows = [];
+                    while (index < lines.length && lines[index].includes('|') && lines[index].trim()) {
+                        rows.push(tableCells(lines[index]));
+                        index++;
+                    }
+                    output.push(`<div class="lesson-table-wrap"><table><thead><tr>${headers.map(cell => `<th>${renderInlineMarkdown(cell)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${headers.map((_, cellIndex) => `<td>${renderInlineMarkdown(row[cellIndex] || '')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+                    continue;
+                }
+
+                if (/^\s*>/.test(line)) {
+                    const quoteLines = [];
+                    while (index < lines.length && /^\s*>/.test(lines[index])) {
+                        quoteLines.push(lines[index].replace(/^\s*>\s?/, '').trim());
+                        index++;
+                    }
+                    output.push(`<blockquote>${quoteLines.map(renderInlineMarkdown).join('<br>')}</blockquote>`);
+                    continue;
+                }
+
+                const listItem = line.match(/^\s*([-*+]|\d+\.)\s+/);
+                if (listItem) {
+                    const isOrdered = /^\d/.test(listItem[1]);
+                    const items = [];
+                    while (index < lines.length) {
+                        const match = lines[index].match(/^\s*([-*+]|\d+\.)\s+(.+)$/);
+                        if (!match || /^\d/.test(match[1]) !== isOrdered) break;
+                        items.push(`<li>${renderInlineMarkdown(match[2])}</li>`);
+                        index++;
+                    }
+                    const tag = isOrdered ? 'ol' : 'ul';
+                    output.push(`<${tag}>${items.join('')}</${tag}>`);
+                    continue;
+                }
+
+                const paragraph = [line.trim()];
+                index++;
+                while (index < lines.length && lines[index].trim() && !isBlockStart(lines[index])) {
+                    paragraph.push(lines[index].trim());
+                    index++;
+                }
+                output.push(`<p>${paragraph.map(renderInlineMarkdown).join('<br>')}</p>`);
+            }
+
+            return output.join('\n');
+        }
+
+        function showPage(page) {
+            homePage.classList.toggle('hidden', page !== 'home');
+            lessonPage.classList.toggle('hidden', !page.startsWith('lesson-'));
+            gardanPage.classList.toggle('hidden', page !== 'gardans');
+            document.querySelectorAll('.lesson-nav-button').forEach(button => {
+                if (button.dataset.page === page) {
+                    button.setAttribute('aria-current', 'page');
+                } else {
+                    button.removeAttribute('aria-current');
+                }
+            });
+        }
+
+        async function openLesson(lessonNumber) {
+            currentLesson = lessonNumber;
+            const page = `lesson-${lessonNumber}`;
+            showPage(page);
+            lessonContent.innerHTML = '<p>سبق لوڈ ہو رہا ہے...</p>';
+            lessonError.classList.add('hidden');
+
+            const previousLesson = document.getElementById('previousLesson');
+            const nextButtons = [
+                document.getElementById('nextLesson'),
+                document.getElementById('nextLessonBottom')
+            ];
+            previousLesson.disabled = lessonNumber === 1;
+            previousLesson.classList.toggle('opacity-50', previousLesson.disabled);
+            nextButtons.forEach(button => {
+                button.disabled = lessonNumber === 8;
+                button.classList.toggle('opacity-50', button.disabled);
+                button.textContent = lessonNumber === 8 ? 'آخری سبق' : 'اگلا سبق →';
+            });
+
+            try {
+                let content = lessonCache.get(lessonNumber);
+                if (!content) {
+                    const response = await fetch(`Lesson-0${lessonNumber}.md`);
+                    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                    content = await response.text();
+                    lessonCache.set(lessonNumber, content);
+                }
+                if (currentLesson === lessonNumber) lessonContent.innerHTML = renderMarkdown(content);
+            } catch (error) {
+                console.error(`Error loading lesson ${lessonNumber}:`, error);
+                lessonContent.innerHTML = '';
+                lessonError.textContent = `سبق ${String(lessonNumber).padStart(2, '0')} لوڈ نہیں ہو سکا۔ براہِ کرم یقینی بنائیں کہ Lesson-0${lessonNumber}.md اسی فولڈر میں موجود ہے اور آپ Live Server استعمال کر رہے ہیں۔`;
+                lessonError.classList.remove('hidden');
+            }
+        }
+
+        document.addEventListener('click', event => {
+            const pageButton = event.target.closest('[data-page]');
+            if (pageButton) {
+                const page = pageButton.dataset.page;
+                if (page.startsWith('lesson-')) {
+                    openLesson(Number(page.slice('lesson-'.length)));
+                } else {
+                    showPage(page);
+                }
+            }
+        });
+
+        document.getElementById('previousLesson').addEventListener('click', () => {
+            if (currentLesson > 1) openLesson(currentLesson - 1);
+        });
+        document.getElementById('nextLesson').addEventListener('click', () => {
+            if (currentLesson < 8) openLesson(currentLesson + 1);
+        });
+        document.getElementById('nextLessonBottom').addEventListener('click', () => {
+            if (currentLesson < 8) openLesson(currentLesson + 1);
+        });
+
+        function speakEnglish(text) {
+            if (!('speechSynthesis' in window)) {
+                console.warn('Speech synthesis is not supported by this browser.');
+                return;
+            }
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.9;
+            utterance.pitch = 0.9;
+
+            const usVoices = window.speechSynthesis.getVoices()
+                .filter(voice => /^en[-_]US$/i.test(voice.lang));
+            const maleUsVoice = usVoices.find(voice =>
+                /(david|alex|fred|aaron|guy|mark|male)/i.test(voice.name)
+            );
+            utterance.voice = maleUsVoice || usVoices[0] || null;
+
+            window.speechSynthesis.cancel();
+            window.speechSynthesis.speak(utterance);
+        }
+
+        document.addEventListener('click', event => {
+            const button = event.target.closest('.speakable');
+            if (button) speakEnglish(button.textContent.trim());
+        });
+
+        // 1. Load JSON File on Startup
+        async function loadJSONData() {
+            try {
+                const response = await fetch('all_gardans.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+                allVerbsData = await response.json();
+                
+                totalVerbsCount.textContent = allVerbsData.length;
+                document.getElementById('dashboardVerbCount').textContent = allVerbsData.length.toLocaleString();
+                const totalGardans = allVerbsData.reduce((total, verb) => total + (verb.gardans?.length || 0), 0);
+                const totalForms = allVerbsData.reduce((total, verb) =>
+                    total + (verb.gardans || []).reduce((gardanTotal, gardan) => gardanTotal + (gardan.sighay?.length || 0), 0), 0);
+                document.getElementById('dashboardGardanCount').textContent = totalGardans.toLocaleString();
+                document.getElementById('dashboardFormCount').textContent = totalForms.toLocaleString();
+                populateVerbDropdown();
+                
+                // Select the first verb & first gardan automatically
+                if (allVerbsData.length > 0) {
+                    verbSelect.value = 0;
+                    populateGardanDropdown(0);
+                    renderSelectedView();
+                }
+            } catch (error) {
+                console.error("Error loading JSON:", error);
+                errorBox.classList.remove('hidden');
+                verbSelect.innerHTML = '<option value="">ڈیٹا لوڈ نہیں ہو سکا</option>';
+            }
+        }
+
+        // 2. Populate Column 1 Dropdown (Verbs)
+        function populateVerbDropdown() {
+            verbSelect.innerHTML = '';
+            allVerbsData.forEach((verb, index) => {
+                const option = document.createElement('option');
+                option.value = index;
+                const num = verb.id ? `${verb.id}. ` : `${index + 1}. `;
+                option.textContent = `${num}${verb.arabic}  —  (${verb.urdu})`;
+                verbSelect.appendChild(option);
+            });
+        }
+
+        // 3. Populate Column 2 Dropdown (36 Gardans for selected verb)
+        function populateGardanDropdown(verbIndex) {
+            const previousGardanNo = gardanSelect.value;
+            gardanSelect.innerHTML = '';
+            
+            const selectedVerb = allVerbsData[verbIndex];
+            if (!selectedVerb || !selectedVerb.gardans) return;
+
+            selectedVerb.gardans.forEach((gardan, gIndex) => {
+                const option = document.createElement('option');
+                option.value = gIndex;
+                option.textContent = `${gardan.gardan_no}. ${gardan.gardan_name}`;
+                gardanSelect.appendChild(option);
+            });
+
+            // Keep the same Gardan selected when switching verbs if possible
+            if (previousGardanNo !== "" && previousGardanNo < selectedVerb.gardans.length) {
+                gardanSelect.value = previousGardanNo;
+            } else {
+                gardanSelect.value = 0;
+            }
+        }
+
+        // 4. Render Verb Details & Gardan Table
+        function renderSelectedView() {
+            const vIndex = verbSelect.value;
+            const gIndex = gardanSelect.value;
+
+            if (vIndex === "" || gIndex === "") return;
+
+            const verb = allVerbsData[vIndex];
+            const gardan = verb.gardans[gIndex];
+
+            // Show cards with animation reset
+            verbDetailsCard.classList.remove('hidden');
+            gardanTableCard.classList.remove('hidden');
+
+            // Update Verb Details Card
+            document.getElementById('verbBadge').textContent = `VERB #${verb.id || (parseInt(vIndex) + 1)}`;
+            document.getElementById('displayArabic').textContent = verb.arabic;
+            document.getElementById('displayUrdu').textContent = verb.urdu;
+            document.getElementById('displayEnglish').textContent = verb.english;
+
+            // Update Gardan Table Header
+            document.getElementById('displayGardanNo').textContent = gardan.gardan_no;
+            document.getElementById('displayGardanName').textContent = gardan.gardan_name;
+            document.getElementById('displaySighayCount').textContent = `کل ${gardan.sighay.length} صیغے`;
+
+            // Populate Table Rows
+            const tbody = document.getElementById('gardanTableBody');
+            tbody.innerHTML = '';
+
+            // Subtle badge colors for Ghayib, Hadir, Mutakallim
+            gardan.sighay.forEach((item, idx) => {
+                let rowAccent = "hover:bg-indigo-50/60";
+                let badgeColor = "bg-slate-100 text-slate-600";
+
+                if (item.sigha.includes("غائب")) {
+                    badgeColor = "bg-blue-100 text-blue-700";
+                } else if (item.sigha.includes("حاضر")) {
+                    badgeColor = "bg-purple-100 text-purple-700";
+                } else if (item.sigha.includes("متکلم")) {
+                    badgeColor = "bg-amber-100 text-amber-800";
+                }
+
+                const tr = document.createElement('tr');
+                tr.className = `transition-colors duration-150 ${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/50'} ${rowAccent}`;
+                
+                tr.innerHTML = `
+                    <td class="py-3.5 px-5 text-center">
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg text-xs font-english font-bold ${badgeColor}">
+                            ${idx + 1}
+                        </span>
+                    </td>
+                    <td class="py-3.5 px-6 font-bold text-slate-800 text-lg">
+                        ${item.sigha}
+                    </td>
+                    <td class="py-3.5 px-6 text-left font-english font-medium text-slate-700 text-base">
+                        <button type="button" class="speakable w-full text-left">${item.english}</button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // Event Listeners
+        verbSelect.addEventListener('change', (e) => {
+            populateGardanDropdown(e.target.value);
+            renderSelectedView();
+        });
+
+        gardanSelect.addEventListener('change', () => {
+            renderSelectedView();
+        });
+
+        // Start App
+        loadJSONData();
+    </script>
+</body>
+</html>
