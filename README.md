@@ -68,7 +68,7 @@ Designed in **Urdu** for clarity and depth, the built-in curriculum (`Lesson-01.
 
 ### ✨ Key Features
 
-* **⚡ Zero-Latency Lookup across 52,325 Seeghas:** Instant filtering and navigation across all 125 *Abwab* and 36 *Gardans* powered by `all_gardans.json`.
+* **⚡ Zero-Latency Lookup across 53,250 Seeghas:** Instant filtering and navigation across all 125 *Abwab* and 36 *Gardans* powered by `all_gardans.json`.
 * **🌍 Side-by-Side Trilingual Clarity:** View the Arabic *Seegha*, its classical Urdu translation, and its exact English grammatical translation together.
 * **🖋️ Authentic Embedded Typography:** Includes custom web fonts (`Arabic.woff` & `Urdu.woff`) so Arabic diacritics (*Harakat*) and Urdu script render cleanly on every device without requiring system font installations.
 * **📖 Built-In Markdown Lesson Reader:** Seamlessly study all 8 structured Urdu lessons directly inside the interface.
