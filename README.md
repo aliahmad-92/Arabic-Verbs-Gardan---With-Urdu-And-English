@@ -3,7 +3,7 @@
 # 📖 علم الصرف — Arabic Verb Conjugation (Gardan) & Trilingual Translation Engine
 ### *Interactive Dars-e-Nizami (نصاب الصرف) Learning Platform: Arabic • Urdu • English*
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Start_Learning_Now-10B981?style=for-the-badge)]([https://aliahmad-92.github.io/Arabic-Verbs-Gardan---With-Urdu-And-English/](https://aliahmad-92.github.io/Arabic-Verbs-Gardan---With-Urdu-And-English/))
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Start_Learning_Now-10B981?style=for-the-badge)]([https://aliahmad-92.github.io/Arabic-Verbs-Gardan---With-Urdu-And-English/])
 ![Abwab](https://img.shields.io/badge/Arabic_Abwab_(ابواب)-125-0EA5E9?style=for-the-badge)
 ![Gardans](https://img.shields.io/badge/Gardans_Per_Baab-36-8B5CF6?style=for-the-badge)
 ![Seeghas](https://img.shields.io/badge/Total_Seeghas_(صیغہ)-52%2C325-F59E0B?style=for-the-badge)
