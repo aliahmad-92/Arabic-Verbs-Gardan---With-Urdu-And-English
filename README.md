@@ -3,7 +3,7 @@
 # 📖 علم الصرف — Arabic Verb Conjugation (Gardan) & Trilingual Translation Engine
 ### *Interactive Dars-e-Nizami (نصاب الصرف) Learning Platform: Arabic • Urdu • English*
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Start_Learning_Now-10B981?style=for-the-badge)](https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Start_Learning_Now-10B981?style=for-the-badge)]([https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/](https://aliahmad-92.github.io/Arabic-Verbs-Gardan---With-Urdu-And-English/))
 ![Abwab](https://img.shields.io/badge/Arabic_Abwab_(ابواب)-125-0EA5E9?style=for-the-badge)
 ![Gardans](https://img.shields.io/badge/Gardans_Per_Baab-36-8B5CF6?style=for-the-badge)
 ![Seeghas](https://img.shields.io/badge/Total_Seeghas_(صیغہ)-52%2C325-F59E0B?style=for-the-badge)
@@ -11,7 +11,7 @@
 
 **Master Arabic Morphology (*Ilm-us-Sarf*) and learn how to accurately translate any Arabic *Gardan* and *Seegha* into both Urdu and English.**
 
-[🌐 Launch Live Web App](https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/) • [📚 Curriculum Overview](#-8-step-structured-curriculum) • [📊 Dataset Architecture](#-massive-morphological-dataset) • [💻 Local Setup](#-how-to-run-locally)
+[🌐 Launch Live Web App]([https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/](https://aliahmad-92.github.io/Arabic-Verbs-Gardan---With-Urdu-And-English/)) • [📚 Curriculum Overview](#-8-step-structured-curriculum) • [📊 Dataset Architecture](#-massive-morphological-dataset) • [💻 Local Setup](#-how-to-run-locally)
 
 </div>
 
@@ -23,7 +23,7 @@ In traditional **Dars-e-Nizami** scholarship, **علم الصرف (*Ilm-us-Sarf*
 
 While traditional students learn to translate Arabic verb forms (*Seeghas*) into Urdu, bridging that classical knowledge directly into **accurate English translation** can be challenging. This project solves that gap by combining:
 1. **8 Progressive Urdu Lessons** teaching the core rules and patterns of translating Arabic *Gardans* into English.
-2. **A Comprehensive Interactive Database of 52,325 Conjugated Forms (*Seeghas*)** across **125 Arabic *Abwab***, with instant **Arabic, Urdu, and English** translations for every single form.
+2. **A Comprehensive Interactive Database of 53,250 Conjugated Forms (*Seeghas*)** across **125 Arabic *Abwab***, with instant **Arabic, Urdu, and English** translations for every single form.
 
 ---
 
@@ -43,7 +43,7 @@ Every single verb root and *Baab* is systematically conjugated and mapped across
 | :--- | :---: | :--- |
 | **Arabic Abwab (ابواب)** | **125** | Comprehensive coverage of *Thulathi Mujarrad*, *Mazeed Feeh*, and irregular patterns |
 | **Gardans per Baab** | **36** | Complete morphological tables (*Mazi, Mudari, Amr, Nahi, Active, Passive, etc.*) |
-| **Total Seeghas (صیغہ)** | **52,325** | Fully indexed and searchable conjugated Arabic verb forms |
+| **Total Seeghas (صیغہ)** | **53,250** | Fully indexed and searchable conjugated Arabic verb forms |
 | **Supported Languages** | **3** | **Arabic** (Original Script) • **Urdu** (Classical Dars-e-Nizami Translation) • **English** (Modern Equivalent) |
 | **Custom Typography** | **2 Fonts** | Bundled `Arabic.woff` and `Urdu.woff` for crisp, authentic Nastaliq and Naskh rendering |
 
